@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Detail — Dona Tri Firgianti</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="project-detail.css">
+</head>
+<body>
+    <div class="noise"></div>
+
+    <nav class="navbar scrolled">
+        <a href="index.html" class="navbar-brand">
+            <span class="brand-dot"></span>Dona Tri Firgianti
+        </a>
+        <a href="index.html#portfolio" class="back-btn">
+            <i class="fa-solid fa-arrow-left"></i>
+            <span>Kembali ke Portfolio</span>
+        </a>
+    </nav>
+
+    <section class="pd-hero">
+        <div class="pd-hero-bg">
+            <div class="hero-orb orb-1"></div>
+            <div class="hero-orb orb-2"></div>
+        </div>
+
+        <div class="pd-breadcrumb reveal-up">
+            <a href="index.html">Home</a>
+            <span class="bc-sep"><i class="fa-solid fa-chevron-right"></i></span>
+            <a href="index.html#portfolio">Portfolio</a>
+            <span class="bc-sep"><i class="fa-solid fa-chevron-right"></i></span>
+            <span id="bc-current">Project</span>
+        </div>
+
+        <div class="pd-hero-content reveal-up">
+            <div class="pd-tags" id="pd-tags"></div>
+            <h1 class="pd-title" id="pd-title">Judul Project</h1>
+            <p class="pd-subtitle" id="pd-subtitle">Deskripsi singkat project ini.</p>
+            <div class="pd-meta-row" id="pd-meta-row"></div>
+        </div>
+    </section>
+
+    <div class="pd-cover reveal-up">
+        <div class="pd-cover-inner">
+            <img src="" alt="" class="pd-cover-img" id="pd-cover-img">
+            <div class="pd-cover-shine"></div>
+        </div>
+    </div>
+
+    <main class="pd-main">
+        <aside class="pd-sidebar reveal-left">
+            <div class="sidebar-card">
+                <h4 class="sidebar-heading">Tech Stack</h4>
+                <ul class="sidebar-tags" id="sidebar-stack"></ul>
+            </div>
+            <div class="sidebar-card">
+                <h4 class="sidebar-heading">Kategori</h4>
+                <p class="sidebar-val" id="sidebar-category">—</p>
+            </div>
+            <div class="sidebar-card">
+                <h4 class="sidebar-heading">Tahun</h4>
+                <p class="sidebar-val" id="sidebar-year">2024</p>
+            </div>
+        </aside>
+
+        <article class="pd-article reveal-right">
+
+            <section class="pd-section">
+                <h2 class="pd-section-title">Tentang Project</h2>
+                <p id="pd-about"></p>
+            </section>
+
+            <section class="pd-section">
+                <h2 class="pd-section-title">Fitur Utama</h2>
+                <ul class="pd-feature-list" id="pd-features"></ul>
+            </section>
+
+            <section class="pd-section">
+                <h2 class="pd-section-title">Galeri</h2>
+                <div class="pd-gallery" id="pd-gallery">
+                </div>
+            </section>
+
+        </article>
+    </main>
+
+    <nav class="pd-project-nav reveal-up">
+        <a href="#" class="pnav-btn" id="pnav-prev">
+            <i class="fa-solid fa-arrow-left"></i>
+            <div class="pnav-label">
+                <span>Project Sebelumnya</span>
+                <strong id="pnav-prev-title">—</strong>
+            </div>
+        </a>
+        <a href="index.html#portfolio" class="pnav-home">
+            <i class="fa-solid fa-grid-2"></i>
+            <span>Semua Projects</span>
+        </a>
+        <a href="#" class="pnav-btn pnav-next" id="pnav-next">
+            <div class="pnav-label" style="text-align:right">
+                <span>Project Berikutnya</span>
+                <strong id="pnav-next-title">—</strong>
+            </div>
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+    </nav>
+
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-inner">
+            <button class="lightbox-close" id="lightboxClose"><i class="fa-solid fa-xmark"></i></button>
+            <img src="" alt="" class="lightbox-img" id="lightboxImg">
+            <div class="lightbox-caption" id="lightboxCaption"></div>
+        </div>
+    </div>
+
+    <script>
+    const PROJECTS = [
+        {
+            id: "stokify",
+            title: "Stokify",
+            subtitle: "Sistem inventaris berbasis web yang efisien dan mudah digunakan.",
+            tags: ["Web App", "Laravel"],
+            stack: ["Laravel", "MySQL", "PHP", "HTML", "CSS", "JavaScript"],
+            category: "Web Application",
+            year: "Mei 2025",
+            cover: "/img/inventaris (1).png",
+            about: `Stokify adalah sistem manajemen inventaris berbasis web yang dirancang untuk memudahkan pengelolaan stok barang secara real-time. Sistem ini dibangun menggunakan framework Laravel dengan arsitektur MVC yang terstruktur dan pengelolaan database MySQL yang optimal. Dengan antarmuka yang intuitif, pengguna dapat melakukan pemantauan stok, pencatatan transaksi masuk-keluar barang, hingga pembuatan laporan secara efisien.`,
+            features: [
+                "Sistem CRUD lengkap untuk manajemen inventaris",
+                "Dashboard dengan statistik inventaris",
+                "Sistem autentikasi pengguna",
+                "Interface responsif dan user-friendly",
+                "Manajemen kategori produk",
+                "Laporan inventaris"
+            ],
+            gallery: [
+                { src: "/img/inventaris (4).png", caption: "Dashboard utama Stokify" },
+                { src: "/img/inventaris (1).png", caption: "Dashboard utama Stokify" },
+                { src: "/img/inventaris (5).png", caption: "Daftar Barang Admin" },
+                { src: "/img/inventaris (2).png", caption: "Dashboard user Stokify" },
+                { src: "/img/inventaris (3).png", caption: "Daftar Barang User" },
+                { src: "/img/inventaris (6).png", caption: "Activity log user" },
+            ],
+        },
+        {
+            id: "lamanliterasi",
+            title: "LamanLiterasi",
+            subtitle: "Book Management Web Application",
+            tags: ["REST API", "JWT Auth"],
+            stack: ["Laravel", "MySQL", "REST API", "JWT", "Blade Templating"],
+            category: "Web Application / API",
+            year: "Mei 2025",
+            cover: "/img/lamanliterasi (1).png",
+            about: `LamanLiterasi adalah aplikasi web manajemen buku yang dilengkapi REST API dan sistem autentikasi JSON Web Token (JWT). Aplikasi ini memungkinkan pengguna untuk melakukan operasi CRUD pada data buku, mengelola kategori buku, dan melakukan pencarian dan filter buku. Antarmuka pengguna dibangun menggunakan Blade Templating yang responsif, memastikan pengalaman yang mulus di berbagai perangkat.`,
+            features: [
+                "REST API lengkap untuk operasi CRUD buku",
+                "Sistem autentikasi JWT",
+                "Interface responsif dengan Blade Templating",
+                "Pencarian dan filter buku",
+                "Sistem kategori buku",
+                "Manajemen pengguna"
+            ],
+            gallery: [
+                { src: "/img/lamanliterasi (2).png", caption: "Dashboard Admin" },
+                { src: "/img/lamanliterasi (1).png", caption: "UI LamanLiterasi" },
+                { src: "/img/lamanliterasi (3).png", caption: "UI Detail Buku" },
+            ],
+        },
+        {
+            id: "portfolio",
+            title: "Portfolio Website",
+            subtitle: "Interactive & Responsive Portfolio",
+            tags: ["HTML/CSS", "JavaScript"],
+            stack: ["HTML5", "CSS3", "JavaScript", "MySQL", "Responsive Design"],
+            category: "Frontend Development",
+            year: "2024",
+            cover: "/img/portfolio (1).png",
+            about: `Website portofolio kelompok yang menampilkan informasi dari setiap anggota kelompok baik dari biografi sampai skills yang dimiliki setiap anggota kelompok dengan desain responsif disetiap ukuran layar. Terdapat juga fitur services yang menawarkan jasa joki membuat website maupun aplikasi.`,
+            features: [
+                "Desain responsif untuk semua ukuran layar",
+                "Animasi scroll reveal yang halus",
+                "Tab interaktif (Home, About, Team, Skills, Service)",
+                "Formulir service dengan feedback visual"
+            ],
+            gallery: [
+                { src: "/img/portfolio (1).png", caption: "Tampilan Home" },
+                { src: "/img/portfolio (3).png", caption: "Tampilan About" },
+                { src: "/img/portfolio (4).png", caption: "Tampilan Team" },
+                { src: "/img/portfolio (5).png", caption: "Tampilan Skill" },
+                { src: "/img/portfolio (2).png", caption: "Tampilan Services" },
+            ],
+        },
+        {
+            id: "uxperience",
+            title: "UXperience",
+            subtitle: "Desain UI/UX aplikasi pembelian pulsa dengan prototipe interaktif Figma.",
+            tags: ["UI/UX Design", "Figma"],
+            stack: ["Figma", "UI/UX Design", "Prototyping", "User Research"],
+            category: "UI/UX Design",
+            year: "Feb 2025",
+            cover: "/img/uxperience (1).png",
+            about: `UXperience adalah proyek desain UI/UX untuk aplikasi pembelian pulsa yang berfokus pada kemudahan dan kenyamanan pengguna. Proses desain dimulai dari riset pengguna, pembuatan user persona, wireframing, hingga prototipe interaktif yang siap untuk uji usabilitas. Desain mengutamakan alur transaksi yang cepat dan minimalis sehingga pengguna dapat menyelesaikan pembelian dalam hitungan detik.`,
+            features: [
+                "User research & persona development",
+                "Wireframe low-fidelity hingga high-fidelity",
+                "Prototipe interaktif lengkap di Figma",
+                "Design system dengan komponen yang konsisten",
+                "Alur pengguna yang dioptimalkan untuk konversi",
+                "Desain responsif untuk iOS & Android"
+            ],
+            gallery: [
+                { src: "/img/uxperience (1).png", caption: "UI screens UXperience" },
+                { src: "/img/uxperience (2).png", caption: "UI screens UXperience" },
+                { src: "/img/uxperience (3).png", caption: "UI screens UXperience" },
+                { src: "/img/uxperience (4).png", caption: "UI screens UXperience" },
+                { src: "/img/uxperience (5).png", caption: "UI screens UXperience" },
+            ],
+        },
+        {
+            id: "taskbloom",
+            title: "TaskBloom",
+            subtitle: "Mockup aplikasi manajemen tugas yang intuitif dan mendukung produktivitas.",
+            tags: ["Mockup", "UI/UX Design"],
+            stack: ["Figma", "UI/UX Design", "Mockup", "Prototyping"],
+            category: "UI/UX Design",
+            year: "Mei 2025",
+            cover: "/img/taskbloom (1).png",
+            about: `TaskBloom adalah mockup aplikasi manajemen tugas yang dirancang untuk meningkatkan produktivitas pengguna dengan antarmuka yang ramah dan menyenangkan. Desain terinspirasi dari konsep "blooming" — tugas yang diselesaikan akan "mekar" memberikan kepuasan visual bagi pengguna. Fokus utama adalah kemudahan penggunaan, organisasi tugas yang fleksibel, dan sistem reward visual yang memotivasi.`,
+            features: [
+                "Papan tugas drag-and-drop yang intuitif",
+                "Sistem kategori dan label warna",
+                "Reminder dan notifikasi pintar",
+                "Visual interaktif untuk setiap tugas yang diselesaikan",
+                "Desain yang cerah dan menyenangkan untuk meningkatkan mood kerja"
+            ],
+            gallery: [
+                { src: "/img/taskbloom (1).png", caption: "UI screens TaskBloom" },
+                { src: "/img/taskbloom (2).png", caption: "UI screens TaskBloom" },
+                { src: "/img/taskbloom (3).png", caption: "UI screens TaskBloom" },
+                { src: "/img/taskbloom (4).png", caption: "UI screens TaskBloom" },
+            ],
+        },
+        {
+            id: "mindspace",
+            title: "Mindspace",
+            subtitle: "Desain website kesehatan psikologi untuk Gen Z dengan pendekatan modern.",
+            tags: ["UI/UX Design", "Website"],
+            stack: ["Figma", "Prototyping", "User Research", "UI/UX Design"],
+            category: "UI/UX Design",
+            year: "November 2025",
+            cover: "/img/Mindspace.jpeg",
+            about: `Mindspace adalah desain UI/UX website yang berfokus pada kesehatan mental untuk generasi Z. Dengan pendekatan yang hangat, tidak menghakimi, dan modern, Mindspace dirancang untuk menurunkan stigma kesehatan mental dan mendorong Gen Z untuk lebih terbuka mencari bantuan profesional. Palette warna lembut, tipografi yang friendly, dan konten yang relatable menjadi fondasi desain yang terasa dekat dengan pengguna muda.`,
+            features: [
+                "Landing page yang ramah dan mengundang",
+                "Direktori psikolog dengan filter yang mudah",
+                "Artikel dan konten edukasi kesehatan mental",
+                "Komunitas anonim yang aman",
+                "Desain aksesibel dan inklusif"
+            ],
+            gallery: [
+                { src: "/img/Mindspace.jpeg", caption: "UI screens Mindspace" },
+            ],
+        }
+    ];
+
+    function getProjectId() {
+        const params = new URLSearchParams(window.location.search);
+        return params.get('project') || PROJECTS[0].id;
+    }
+
+    function getProjectIndex(id) {
+        return PROJECTS.findIndex(p => p.id === id);
+    }
+
+    function render(project, idx) {
+        document.title = `${project.title} — Dona Tri Firgianti`;
+        document.getElementById('bc-current').textContent = project.title;
+
+        const tagsEl = document.getElementById('pd-tags');
+        tagsEl.innerHTML = project.tags.map(t => `<span class="pd-tag">${t}</span>`).join('');
+
+        document.getElementById('pd-title').textContent = project.title;
+        document.getElementById('pd-subtitle').textContent = project.subtitle;
+        document.getElementById('pd-meta-row').innerHTML = `
+            <span class="pd-meta-item"><i class="fa-solid fa-folder"></i> ${project.category}</span>
+            <span class="pd-meta-item"><i class="fa-solid fa-calendar"></i> ${project.year}</span>
+        `;
+
+        const coverImg = document.getElementById('pd-cover-img');
+        coverImg.src = project.cover;
+        coverImg.alt = project.title;
+
+        document.getElementById('sidebar-stack').innerHTML =
+            project.stack.map(s => `<li><span class="s-tag">${s}</span></li>`).join('');
+
+        document.getElementById('sidebar-category').textContent = project.category;
+        document.getElementById('sidebar-year').textContent = project.year;
+        document.getElementById('pd-about').innerHTML =
+            project.about.split('\n\n').map(p => `<p>${p}</p>`).join('');
+
+        document.getElementById('pd-features').innerHTML =
+            project.features.map(f => `
+                <li class="pd-feature-item">
+                    <span class="feat-icon"><i class="fa-solid fa-check"></i></span>
+                    <span>${f}</span>
+                </li>
+            `).join('');
+
+        const galleryEl = document.getElementById('pd-gallery');
+        galleryEl.innerHTML = project.gallery.map((g, i) => `
+            <div class="gallery-item" data-src="${g.src}" data-caption="${g.caption}">
+                <img src="${g.src}" alt="${g.caption}" loading="lazy">
+                <div class="gallery-overlay">
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    <span>${g.caption}</span>
+                </div>
+            </div>
+        `).join('');
+
+        const prev = PROJECTS[idx - 1];
+        const next = PROJECTS[idx + 1];
+        const prevBtn = document.getElementById('pnav-prev');
+        const nextBtn = document.getElementById('pnav-next');
+
+        if (prev) {
+            document.getElementById('pnav-prev-title').textContent = prev.title;
+            prevBtn.href = `project-detail.html?project=${prev.id}`;
+            prevBtn.style.visibility = 'visible';
+        } else {
+            prevBtn.style.visibility = 'hidden';
+        }
+
+        if (next) {
+            document.getElementById('pnav-next-title').textContent = next.title;
+            nextBtn.href = `project-detail.html?project=${next.id}`;
+            nextBtn.style.visibility = 'visible';
+        } else {
+            nextBtn.style.visibility = 'hidden';
+        }
+    }
+
+    function initLightbox() {
+        const lightbox    = document.getElementById('lightbox');
+        const lbImg       = document.getElementById('lightboxImg');
+        const lbCaption   = document.getElementById('lightboxCaption');
+        const lbClose     = document.getElementById('lightboxClose');
+
+        document.getElementById('pd-gallery').addEventListener('click', e => {
+            const item = e.target.closest('.gallery-item');
+            if (!item) return;
+            lbImg.src     = item.dataset.src;
+            lbCaption.textContent = item.dataset.caption;
+            lightbox.classList.add('open');
+            document.body.style.overflow = 'hidden';
+        });
+
+        const close = () => { lightbox.classList.remove('open'); document.body.style.overflow = ''; };
+        lbClose.addEventListener('click', close);
+        lightbox.addEventListener('click', e => { if (e.target === lightbox) close(); });
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+    }
+
+    function initReveal() {
+        const obs = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const delay = entry.target.dataset.delay || 0;
+                    setTimeout(() => entry.target.classList.add('visible'), parseInt(delay));
+                    obs.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal-up, .reveal-left, .reveal-right').forEach(el => obs.observe(el));
+    }
+
+    function initNavbar() {
+        const navbar = document.querySelector('.navbar');
+        window.addEventListener('scroll', () => {
+            navbar.classList.toggle('scrolled', window.scrollY > 10);
+        });
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+        const id  = getProjectId();
+        const idx = getProjectIndex(id);
+        const project = PROJECTS[idx] || PROJECTS[0];
+
+        render(project, idx < 0 ? 0 : idx);
+        initReveal();
+        initLightbox();
+        initNavbar();
+    });
+    </script>
+</body>
+</html>

@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dona Tri Firgianti — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="noise"></div>
+
+    <nav class="navbar" id="navbar">
+        <a href="#home" class="navbar-brand">
+            <span class="brand-dot"></span>Dona Tri Firgianti
+        </a>
+        <ul class="navbar-nav">
+            <li><a href="#home"      class="nav-link active" data-section="home">Home</a></li>
+            <li><a href="#about"     class="nav-link"        data-section="about">About</a></li>
+            <li><a href="#portfolio" class="nav-link"        data-section="portfolio">Portfolio</a></li>
+            <li><a href="#contact"   class="nav-link"        data-section="contact">Contact</a></li>
+        </ul>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+            <span></span><span></span>
+        </button>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#home" class="mobile-link">Home</a></li>
+            <li><a href="#about" class="mobile-link">About</a></li>
+            <li><a href="#portfolio" class="mobile-link">Portfolio</a></li>
+            <li><a href="#contact" class="mobile-link">Contact</a></li>
+        </ul>
+    </div>
+
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="hero-orb orb-1"></div>
+            <div class="hero-orb orb-2"></div>
+            <div class="hero-orb orb-3"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title reveal-up">
+                <span class="title-line">Hii.. Aku Dona</span>
+                <span class="title-line italic">Tri Firgianti</span>
+            </h1>
+            <p class="hero-sub reveal-up">
+                Mahasiswi D4 Manajemen Informatika<br>
+                <span class="hero-uni">di Universitas Negeri Surabaya</span>
+            </p>
+            <div class="hero-cta reveal-up">
+                <a href="#portfolio" class="btn btn-primary">Lihat Portfolio</a>
+                <a href="#contact"   class="btn btn-ghost">Hubungi Saya</a>
+            </div>
+        </div>
+        <div class="hero-marquee">
+            <div class="marquee-track" id="marqueeTrack">
+                <span>Laravel</span><span class="sep">&#10022;</span>
+                <span>Flutter</span><span class="sep">&#10022;</span>
+                <span>Figma</span><span class="sep">&#10022;</span>
+                <span>UI/UX Design</span><span class="sep">&#10022;</span>
+                <span>PHP</span><span class="sep">&#10022;</span>
+                <span>JavaScript</span><span class="sep">&#10022;</span>
+                <span>Bootstrap</span><span class="sep">&#10022;</span>
+                <span>Tailwind CSS</span><span class="sep">&#10022;</span>
+                <span>Git</span><span class="sep">&#10022;</span>
+                <span>MySQL</span><span class="sep">&#10022;</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-grid">
+            <div class="about-image-col">
+                <div class="about-img-frame reveal-left">
+                    <img src="/img/profile.jpeg" alt="Dona Tri Firgianti" class="about-img">
+                    <div class="img-deco-1"></div>
+                    <div class="img-deco-2"></div>
+                </div>
+            </div>
+            <div class="about-text-col reveal-right">
+                <p class="section-label">About Me</p>
+                <h2>Dona Tri <em>Firgianti</em></h2>
+                <p class="about-desc">Saya adalah mahasiswi prodi D4 Manajemen Informatika semester 6 yang memiliki semangat tinggi dalam dunia teknologi informasi. Dengan pengalaman di berbagai proyek pengembangan perangkat lunak, saya selalu termotivasi untuk belajar dan menciptakan hal-hal baru.</p>
+                <div class="education-section">
+                    <h3 class="edu-title">Pendidikan</h3>
+                    <div class="education-list">
+                        <div class="edu-item">
+                            <div class="edu-marker"></div>
+                            <div class="edu-content">
+                                <span class="edu-year">2023 - Sekarang</span>
+                                <h4>D4 Manajemen Informatika</h4>
+                                <p>Universitas Negeri Surabaya</p>
+                            </div>
+                        </div>
+                        <div class="edu-item">
+                            <div class="edu-marker"></div>
+                            <div class="edu-content">
+                                <span class="edu-year">2020 - 2023</span>
+                                <h4>SMA Negeri 1 Krian</h4>
+                                <p>Jurusan IPA</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <a href="#contact" class="btn btn-primary">Mari Berkolaborasi</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="section-header reveal-up">
+            <p class="section-label">Portfolio</p>
+            <h2 class="section-heading">Karya &amp; <em>Pencapaian</em></h2>
+        </div>
+
+        <div class="portfolio-tabs reveal-up">
+            <button class="tab-btn active" data-tab="projects">
+                <i class="fa-solid fa-code"></i> Projects
+            </button>
+            <button class="tab-btn" data-tab="certificates">
+                <i class="fa-solid fa-certificate"></i> Certificates
+            </button>
+            <button class="tab-btn" data-tab="techstack">
+                <i class="fa-solid fa-layer-group"></i> Tech Stack
+            </button>
+        </div>
+
+        <div class="tab-panel active" id="panel-projects">
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-img-wrap">
+                        <img src="/img/inventaris (1).png" alt="Stokify" class="project-img">
+                        <div class="project-overlay"><button class="btn btn-ghost-sm" onclick="window.location.href='project-detail.html?project=stokify'">View Project</button></div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-tag">Web App</span>
+                            <span class="project-tag">Laravel</span>
+                        </div>
+                        <h3 class="project-title">Stokify</h3>
+                        <p class="project-desc">Sistem inventaris berbasis web menggunakan Laravel dengan implementasi CRUD dan pengelolaan database yang optimal.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img-wrap">
+                        <img src="/img/lamanliterasi (1).png" alt="LamanLiterasi" class="project-img">
+                        <div class="project-overlay"><button class="btn btn-ghost-sm" onclick="window.location.href='project-detail.html?project=lamanliterasi'">View Project</button></div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-tag">REST API</span>
+                            <span class="project-tag">JWT Auth</span>
+                        </div>
+                        <h3 class="project-title">LamanLiterasi</h3>
+                        <p class="project-desc">Aplikasi web dengan REST API dan autentikasi JWT untuk manajemen buku dengan keamanan sistem yang robust.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img-wrap">
+                        <img src="/img/portfolio (1).png" alt="Portfolio Website" class="project-img">
+                        <div class="project-overlay"><button class="btn btn-ghost-sm" onclick="window.location.href='project-detail.html?project=portfolio'">View Project</button></div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-tag">HTML/CSS</span>
+                            <span class="project-tag">Javascript</span>
+                        </div>
+                        <h3 class="project-title">Portfolio Website</h3>
+                        <p class="project-desc">Website portofolio responsif dengan animasi interaktif dan optimasi SEO untuk menampilkan karya dan kemampuan.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img-wrap">
+                        <img src="/img/uxperience (1).png" alt="UXperience" class="project-img">
+                        <div class="project-overlay"><button class="btn btn-ghost-sm" onclick="window.location.href='project-detail.html?project=uxperience'">View Project</button></div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-tag">UI/UX Design</span>
+                            <span class="project-tag">Figma</span>
+                        </div>
+                        <h3 class="project-title">UXperience</h3>
+                        <p class="project-desc">Desain UI/UX aplikasi pembelian pulsa dengan prototipe interaktif menggunakan Figma untuk meningkatkan user experience.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img-wrap">
+                        <img src="/img/taskbloom (1).png" alt="TaskBloom" class="project-img">
+                        <div class="project-overlay"><button class="btn btn-ghost-sm" onclick="window.location.href='project-detail.html?project=taskbloom'">View Project</button></div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-tag">Mockup</span>
+                            <span class="project-tag">UI/UX Design</span>
+                        </div>
+                        <h3 class="project-title">TaskBloom</h3>
+                        <p class="project-desc">Mockup aplikasi manajemen tugas dengan fokus pada user experience yang intuitif dan productivity enhancement.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img-wrap">
+                        <img src="/img/Mindspace.jpeg" alt="Mindspace" class="project-img">
+                        <div class="project-overlay"><button class="btn btn-ghost-sm" onclick="window.location.href='project-detail.html?project=mindspace'">View Project</button></div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-tag">UI/UX Design</span>
+                            <span class="project-tag">Website</span>
+                        </div>
+                        <h3 class="project-title">Mindspace</h3>
+                        <p class="project-desc">Desain UI/UX website Mindspace, sebuah website tentang kesehatan psikolog gen z dengan prototipe interaktif menggunakan Figma.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-panel" id="panel-certificates">
+            <div class="certs-grid">
+                <div class="cert-card">
+                    <div class="cert-img-wrap">
+                        <img src="/img/sertifikat (1).jpg" alt="Sertifikat 1" class="cert-img">
+                        <div class="cert-hover-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        <div class="cert-placeholder"><i class="fa-solid fa-image"></i><span>sertifikat (1).jpg</span></div>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-img-wrap">
+                        <img src="/img/sertifikat (2).jpg" alt="Sertifikat 2" class="cert-img">
+                        <div class="cert-hover-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        <div class="cert-placeholder"><i class="fa-solid fa-image"></i><span>sertifikat (2).jpg</span></div>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-img-wrap">
+                        <img src="/img/sertifikat (3).jpg" alt="Sertifikat 3" class="cert-img">
+                        <div class="cert-hover-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        <div class="cert-placeholder"><i class="fa-solid fa-image"></i><span>sertifikat (3).jpg</span></div>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-img-wrap">
+                        <img src="/img/sertifikat (4).jpg" alt="Sertifikat 4" class="cert-img">
+                        <div class="cert-hover-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        <div class="cert-placeholder"><i class="fa-solid fa-image"></i><span>sertifikat (4).jpg</span></div>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-img-wrap">
+                        <img src="/img/sertifikat (5).png" alt="Sertifikat 5" class="cert-img">
+                        <div class="cert-hover-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        <div class="cert-placeholder"><i class="fa-solid fa-image"></i><span>sertifikat (5).png</span></div>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-img-wrap">
+                        <img src="/img/sertifikat (6).jpg" alt="Sertifikat 6" class="cert-img">
+                        <div class="cert-hover-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        <div class="cert-placeholder"><i class="fa-solid fa-image"></i><span>sertifikat (6).jpg</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="lightbox" id="lightbox">
+            <div class="lightbox-inner">
+                <button class="lightbox-close" id="lightboxClose">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+                <img src="" alt="" class="lightbox-img" id="lightboxImg">
+            </div>
+        </div>
+
+        <div class="tab-panel" id="panel-techstack">
+            <div class="techstack-grid">
+                <div class="tech-chip">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">
+                    <span class="tech-chip-name">HTML5</span>
+                </div>
+                <div class="tech-chip">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3">
+                    <span class="tech-chip-name">CSS3</span>
+                </div>
+                <div class="tech-chip">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+                    <span class="tech-chip-name">JavaScript</span>
+                </div>
+                <div class="tech-chip">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP">
+                    <span class="tech-chip-name">PHP</span>
+                </div>
+                <div class="tech-chip">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" alt="Dart">
+                    <span class="tech-chip-name">Dart</span>
+                </div>
+                <div class="tech-chip">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" alt="Laravel">
+                    <span class="tech-chip-name">Laravel</span>
+                </div>
+                <div class="tech-chip">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter">
+                    <span class="tech-chip-name">Flutter</span>
+                </div>
+                <div class="tech-chip">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap">
+                    <span class="tech-chip-name">Bootstrap</span>
+                </div>
+                <div class="tech-chip">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind">
+                    <span class="tech-chip-name">Tailwind</span>
+                </div>
+                <div class="tech-chip">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma">
+                    <span class="tech-chip-name">Figma</span>
+                </div>
+                <div class="tech-chip">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
+                    <span class="tech-chip-name">Git</span>
+                </div>
+                <div class="tech-chip">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub">
+                    <span class="tech-chip-name">GitHub</span>
+                </div>
+                <div class="tech-chip">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL">
+                    <span class="tech-chip-name">MySQL</span>
+                </div>
+                <div class="tech-chip">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code">
+                    <span class="tech-chip-name">VS Code</span>
+                </div>
+                <div class="tech-chip">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" alt="Android Studio">
+                    <span class="tech-chip-name">Android Studio</span>
+                </div>
+                <div class="tech-chip">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="Postman">
+                    <span class="tech-chip-name">Postman</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="contact-wrapper">
+            <div class="contact-header reveal-up">
+                <h2>Contact Me</h2>
+                <p>Tertarik untuk berkolaborasi atau memiliki pertanyaan? Jangan ragu untuk menghubungi saya.</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info-card reveal-up" data-delay="100">
+                    <h3>Informasi Kontak</h3>
+                    <div class="contact-links">
+                        <a href="mailto:dona.23023@mhs.unesa.ac.id" class="contact-link" target="_blank">
+                            <div class="contact-link-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-link-text">
+                                <span>Email</span>
+                                <strong>dona.23023@mhs.unesa.ac.id</strong>
+                            </div>
+                        </a>
+                        <a href="https://github.com/DonaTriFirgianti" target="_blank" class="contact-link">
+                            <div class="contact-link-icon"><i class="fab fa-github"></i></div>
+                            <div class="contact-link-text">
+                                <span>GitHub</span>
+                                <strong>@DonaTriFirgianti</strong>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form-card reveal-up" data-delay="200">
+                    <h3>Kirim Pesan</h3>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Nama</label>
+                            <input type="text" class="form-control" id="name" placeholder="Masukkan nama Anda" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" placeholder="Masukkan email Anda" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Pesan</label>
+                            <textarea class="form-control" id="message" rows="4" placeholder="Tulis pesan Anda di sini..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Kirim Pesan</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const marqueeTrack = document.getElementById('marqueeTrack');
+        if (marqueeTrack) {
+            const clone = marqueeTrack.innerHTML;
+            marqueeTrack.innerHTML = clone + clone;
+        }
+
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            navbar.classList.toggle('scrolled', window.scrollY > 60);
+        });
+
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('open');
+            mobileMenu.classList.toggle('open');
+        });
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.classList.remove('open');
+                mobileMenu.classList.remove('open');
+            });
+        });
+
+        const revealObserver = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const delay = entry.target.dataset.delay || 0;
+                    setTimeout(() => entry.target.classList.add('visible'), parseInt(delay));
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.reveal-up, .reveal-left, .reveal-right').forEach(el => revealObserver.observe(el));
+
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-link');
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(s => { if (window.scrollY >= s.offsetTop - 100) current = s.id; });
+            navLinks.forEach(l => l.classList.toggle('active', l.dataset.section === current));
+        });
+
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+                document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+                btn.classList.add('active');
+                document.getElementById('panel-' + btn.dataset.tab).classList.add('active');
+            });
+        });
+
+        document.querySelectorAll('.cert-img').forEach(img => {
+            img.addEventListener('error', function() {
+                this.style.display = 'none';
+                const overlay = this.parentElement.querySelector('.cert-hover-overlay');
+                if (overlay) overlay.style.display = 'none';
+                const placeholder = this.parentElement.querySelector('.cert-placeholder');
+                if (placeholder) placeholder.style.display = 'flex';
+            });
+        });
+
+        const lightbox      = document.getElementById('lightbox');
+        const lightboxImg   = document.getElementById('lightboxImg');
+        const lightboxClose = document.getElementById('lightboxClose');
+
+        document.querySelectorAll('.cert-card').forEach(card => {
+            card.addEventListener('click', () => {
+                const img = card.querySelector('.cert-img');
+                if (!img || img.style.display === 'none') return;
+                lightboxImg.src = img.src;
+                lightboxImg.alt = img.alt;
+                lightbox.classList.add('open');
+                document.body.style.overflow = 'hidden';
+            });
+        });
+
+        function closeLightbox() {
+            lightbox.classList.remove('open');
+            document.body.style.overflow = '';
+        }
+        lightboxClose.addEventListener('click', closeLightbox);
+        lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = this.querySelector('button[type=submit]');
+            const orig = btn.innerHTML;
+            btn.innerHTML = '<span>Pesan Terkirim!</span> <i class="fa-solid fa-check"></i>';
+            setTimeout(() => btn.innerHTML = orig, 3000);
+        });
+    </script>
+</body>
+</html>
