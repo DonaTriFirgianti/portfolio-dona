@@ -1,4 +1,4 @@
-Website Portofolio Dona Tri Firgianti Mahasiswi D4 Manajemen Informatika, Universitas Negeri Surabaya.*
+Website Portofolio Dona Tri Firgianti Mahasiswi D4 Manajemen Informatika, Universitas Negeri Surabaya.
 
 <div align="center">
 
