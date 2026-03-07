@@ -33,8 +33,6 @@ Website portofolio ini dirancang dengan estetika elegan menggunakan palet warna 
 
 ---
 
----
-
 ## 🛠️ Tech Stack
 
 | Teknologi | Kegunaan |
